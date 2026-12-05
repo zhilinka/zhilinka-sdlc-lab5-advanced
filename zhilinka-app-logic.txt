@@ -1,1 +1,2 @@
 Version 1: initial logic by zhilinka
+Version 2: added input validation
