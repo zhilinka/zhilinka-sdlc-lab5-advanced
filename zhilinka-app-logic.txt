@@ -4,3 +4,4 @@ Version 3: improved calculation
 Version 4: BUG - wrong formula introduced
 Version 5: added logging
 Version 6: code cleanup
+FIX: corrected the formula
