@@ -1,3 +1,4 @@
 Version 1: initial logic by zhilinka
 Version 2: added input validation
 Version 3: improved calculation
+Version 4: BUG - wrong formula introduced
