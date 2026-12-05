@@ -3,3 +3,4 @@ Version 2: added input validation
 Version 3: improved calculation
 Version 4: BUG - wrong formula introduced
 Version 5: added logging
+Version 6: code cleanup
